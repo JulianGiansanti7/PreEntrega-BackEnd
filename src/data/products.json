@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "title": "Notebook ASUS",
+    "description": "16 ram, 1Tb",
+    "code": "REM001",
+    "price": 2000,
+    "status": true,
+    "stock": 10,
+    "category": "notebooks",
+    "thumbnail": ""
+  }
+]
